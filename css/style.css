@@ -290,3 +290,8 @@ section>.wrap{position:relative;z-index:1}
 .kosher::before{content:"✔ "}
 .kosher-foot{font-weight:700;margin-bottom:4px}
 @media (max-width:600px){.kosher{font-size:14px;padding:4px 12px}}
+.menu-print{display:flex;align-items:center;gap:12px;margin:-6px auto 16px;background:#fff;border:2px solid var(--gold);border-radius:16px;padding:6px 8px 6px 16px;cursor:pointer;font:inherit;color:var(--ink);box-shadow:var(--shadow-s)}
+.menu-print img{border-radius:10px;width:60px;height:auto}
+.menu-print span{display:flex;flex-direction:column;text-align:start}
+.menu-print small{color:var(--ink2);font-size:13px}
+.menu-print:hover{transform:translateY(-2px)}

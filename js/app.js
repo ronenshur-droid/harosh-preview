@@ -417,6 +417,7 @@
     }
     const op = t.closest("[data-open]"); if (op) { openItem(op.dataset.open); return; }
     if (t.closest("#cartBtn") || t.closest("#cartBarBtn")) { openCart(); return; }
+    if (t.closest("#menuPrint")) { openOv(`<div class="lightbox"><img src="img/menu/menu-full.webp" alt="התפריט המודפס של מטעמי הרוש"></div>`, "lightbox-wrap"); return; }
     const g = t.closest("#galleryList img"); if (g) { openOv(`<div class="lightbox"><img src="${esc(g.dataset.full)}" alt="${esc(g.alt)}"></div>`, "lightbox-wrap"); }
   });
   let st; $("#search").addEventListener("input", (e) => { clearTimeout(st); st = setTimeout(() => { f.q = e.target.value.trim(); renderMenu(); }, 150); });
