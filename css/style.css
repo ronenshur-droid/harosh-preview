@@ -114,7 +114,7 @@ section{padding:64px 0}
 .tag.gold{background:#F6EDD2;color:#8C6A1E}
 .card .opts{font-size:14px;color:var(--olive-d)}
 .card .foot{margin-top:auto;display:flex;align-items:center;gap:10px;padding-top:8px}
-.price{font-family:var(--head);font-size:24px;font-weight:700;color:var(--turq-d)}
+.price{font-family:var(--head);font-size:20px;font-weight:700;color:var(--turq-d)}
 .price small{font-size:14px;color:var(--ink2);font-family:var(--body);font-weight:400}
 .qty{display:inline-flex;align-items:center;border:1.5px solid var(--beige-d);border-radius:999px;overflow:hidden;background:#fff}
 .qty button{border:0;background:transparent;width:34px;height:34px;font-size:20px;cursor:pointer;color:var(--turq-d)}
@@ -274,7 +274,7 @@ section>.wrap{position:relative;z-index:1}
   .grid .card .meta .tag{font-size:11px;padding:1px 8px}
   .grid .card .opts{font-size:12px}
   .grid .card .foot{gap:6px;padding-top:4px;flex-wrap:wrap}
-  .grid .card .price{font-size:19px}
+  .grid .card .price{font-size:17px}
   .grid .card .qty button{width:28px;height:28px;font-size:17px}
   .grid .card .foot .btn{padding:7px 14px;font-size:14px}
   .cat-title h3{font-size:22px;padding:3px 18px 4px}
@@ -295,3 +295,10 @@ section>.wrap{position:relative;z-index:1}
 .menu-print span{display:flex;flex-direction:column;text-align:start}
 .menu-print small{color:var(--ink2);font-size:13px}
 .menu-print:hover{transform:translateY(-2px)}
+
+/* subtle press feedback on every button */
+button,.btn,.chip,.cat-tile{-webkit-tap-highlight-color:transparent}
+button:active,.btn:active,.chip:active,.cat-tile:active{transform:scale(.96);transition:transform .08s}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;background:currentColor;opacity:.18;transform:scale(0);animation:ripple .5s ease-out forwards}
+@keyframes ripple{to{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ripple{display:none}button:active,.btn:active,.chip:active,.cat-tile:active{transform:none}}

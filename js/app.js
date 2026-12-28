@@ -426,6 +426,13 @@
   (async function init() {
     D = await window.Store.load(); S = D.settings;
     try { cart = JSON.parse(localStorage.getItem(CART_KEY) || "[]").filter((l) => item(l.id)); } catch (e) { cart = []; }
+    document.addEventListener("pointerdown", (e) => {
+      const b = e.target.closest("button,.btn,.chip"); if (!b) return;
+      const cs = getComputedStyle(b); if (cs.position === "static") b.style.position = "relative"; if (cs.overflow === "visible") b.style.overflow = "hidden";
+      const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height), w = document.createElement("span");
+      w.className = "ripple"; w.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+      b.appendChild(w); setTimeout(() => w.remove(), 520);
+    });
     applySettings(); renderCats(); renderMenu(); updateCartUi();
     if (S.previewMode) document.body.insertAdjacentHTML("afterbegin", `<div class="preview-bar">🚧 האתר בבנייה – זו גרסת תצוגה. נא לא לבצע הזמנות אמיתיות</div>`);
   })();
