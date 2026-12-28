@@ -363,7 +363,7 @@
   function renderBrand() {
     const s = D.settings;
     panel.innerHTML = `<div class="panel"><h2>מיתוג ופרטי קשר</h2><div class="form-grid">
-      ${field("שם העסק", "settings.name")}${field("סלוגן", "settings.slogan")}${field("שורת תיאור", "settings.tagline")}${field("שם הבעלים", "settings.owner")}
+      ${field("שם העסק", "settings.name")}${field("סלוגן", "settings.slogan")}${field("שורת תיאור", "settings.tagline")}${field("כשרות", "settings.kashrut")}${field("שם הבעלים", "settings.owner")}
       ${field("טלפון לתצוגה", "settings.phoneDisplay", { ltr: true })}${field("מספר וואטסאפ (בפורמט בינלאומי, בלי +)", "settings.whatsapp", { ltr: true, help: "לדוגמה 972525467222. לכאן מגיעות ההזמנות" })}
       ${field("אינסטגרם (בלי @)", "settings.instagram", { ltr: true })}${field("אימייל (לא חובה)", "settings.email", { ltr: true })}</div>
       ${field("כותרת ראשית בעמוד הבית", "settings.heroTitle")}${field("טקסט מתחת לכותרת", "settings.heroText", { area: true, rows: 2 })}

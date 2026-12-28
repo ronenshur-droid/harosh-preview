@@ -7,6 +7,7 @@ window.SITE_DATA = {
     name: "מטעמי הרוש",
     slogan: "אוכל טוב באהבה",
     tagline: "קייטרינג חלבי עשיר",
+    kashrut: "כשרות בד\"ץ מהדרין · ירקות חסלט",
     owner: "מוריה הרוש",
     phoneDisplay: "052-5467222",
     whatsapp: "972525467222",

@@ -32,6 +32,7 @@
   // ---------- page text ----------
   function applySettings() {
     document.querySelectorAll("[data-s]").forEach((el) => { const v = S[el.dataset.s]; if (v) el.textContent = v; });
+    document.querySelectorAll(".kosher,.kosher-foot").forEach((el) => (el.hidden = !S.kashrut));
     if (S.heroImage) $("#heroBg").style.backgroundImage = `url("${S.heroImage}")`;
     const wa = waLink(S.whatsapp, "שלום מוריה, ");
     ["#heroWa", "#waFloat", "#cWa"].forEach((s) => ($(s).href = wa));

@@ -286,3 +286,7 @@ section>.wrap{position:relative;z-index:1}
   .gallery{columns:2;column-gap:8px}
   .gallery img{margin-bottom:8px;border-radius:10px}
 }
+.kosher{display:inline-block;background:rgba(255,255,255,.92);color:#2f5f3a;font-weight:800;font-size:16px;padding:5px 16px;border-radius:999px;border:2px solid var(--gold);margin:4px 0 10px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.kosher::before{content:"✔ "}
+.kosher-foot{font-weight:700;margin-bottom:4px}
+@media (max-width:600px){.kosher{font-size:14px;padding:4px 12px}}
