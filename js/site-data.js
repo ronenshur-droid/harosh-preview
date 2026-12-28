@@ -131,7 +131,7 @@ window.SITE_DATA = {
     { id: "whole-salmon", cat: "sides", name: "דג סלמון שלם", desc: "דג סלמון שלם אפוי.", price: 250, unit: "", tags: ["fish"], photos: ["img/photos/salmon.webp"], options: [], available: true, featured: true, badge: "חדש!" },
     { id: "fish-platter", cat: "sides", name: "פלטת דגים", desc: "דגים מעושנים, משתנה בהתאם למלאי הקיים: דג מקרל, סלמון, הרינג אדום, הרינג לבן, טונה מטובלת ולימון.", price: 280, unit: "", tags: ["fish"], photos: [], options: [], available: true, featured: false },
     { id: "cheese-platter", cat: "sides", name: "פלטת גבינות עשירה", desc: "גבינת עיזים, גבינה צהובה, מוצרלה, גאודה, צ'דר, עגבניות שרי וזיתים.", price: 220, unit: "", tags: [], photos: ["img/photos/cheese.webp"], options: [], available: true, featured: true },
-    { id: "veg-platter", cat: "sides", name: "פלטת ירקות טריים", desc: "מלפפון, גמבה, עגבניות שרי, גזר ותירס גמדי.", price: 50, unit: "", tags: [], photos: ["img/photos/vegplatter.webp", "img/photos/vegplatter2.webp"], options: [], available: true, featured: true },
+    { id: "veg-platter", cat: "sides", name: "פלטת ירקות טריים", desc: "מלפפון, גמבה, עגבניות שרי, גזר ותירס גמדי.", price: 70, unit: "", tags: [], photos: ["img/photos/vegplatter.webp", "img/photos/vegplatter2.webp"], options: [], available: true, featured: true },
     { id: "antipasti-platter", cat: "sides", name: "פלטת אנטיפסטי", desc: "ירקות קלויים בתנור: עגבניות שרי, בצל סגול, גמבה, בטטה, חציל, פישוא ופטריות.", price: 100, unit: "", tags: [], photos: ["img/photos/antipasti.webp", "img/photos/antipasti2.webp"], options: [], available: true, featured: false }
   ]
 };
