@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מטעמי הרוש | קייטרינג חלבי ביתי, מגשי אירוח וסלטים בהזמנה אונליין</title>
+<meta name="description" content="מטעמי הרוש: קייטרינג חלבי עשיר בהכנה ביתית של מוריה הרוש. מגשי אירוח, סלטים, פסטות, פשטידות ותוספות לאירועים ולשבת. הזמנה אונליין, איסוף עצמי מקריית אתא או משלוח לחיפה, הקריות והצפון עד טבריה. אוכל טוב באהבה.">
+<meta name="keywords" content="קייטרינג חלבי קריית אתא, קייטרינג בקריות, קייטרינג חלבי חיפה, מגשי אירוח קריית אתא, קייטרינג חלבי, מגשי אירוח, קייטרינג ביתי, סלטים לאירוע, פשטידות, מגש כריכים, מיני קיש, אוכל ביתי, מטעמי הרוש, מוריה הרוש">
+<meta name="theme-color" content="#2E8F92">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="מטעמי הרוש | אוכל טוב באהבה">
+<meta property="og:description" content="קייטרינג חלבי עשיר בהכנה ביתית: מגשי אירוח, סלטים, פסטות ופשטידות. הזמנה אונליין.">
+<meta property="og:image" content="img/photos/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/photos/hero.webp">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"מטעמי הרוש","alternateName":"Harosh Delicacies","slogan":"אוכל טוב באהבה","servesCuisine":["קייטרינג חלבי","אוכל ביתי"],"telephone":"+972-52-546-7222","image":"img/photos/hero.webp","priceRange":"₪₪","sameAs":["https://www.instagram.com/moriya__harosh/"],"hasMenu":"#menu","acceptsReservations":"False","email":"moriya2909@gmail.com","address":{"@type":"PostalAddress","addressLocality":"קריית אתא","addressCountry":"IL"},"areaServed":["חיפה","נשר","קריית אתא","קריית ביאליק","קריית מוצקין","קריית ים","כפר ביאליק","רכסים","כפר חסידים","שפרעם","עכו","כרמיאל","נצרת","נוף הגליל","כפר כנא","טבריה"]}
+</script>
+</head>
+<body>
+<a class="sr" href="#menu">דילוג לתפריט</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="מטעמי הרוש, לעמוד הבית">
+      <img src="img/logo.png" alt="לוגו מטעמי הרוש" width="74" height="62">
+      <div><b data-s="name">מטעמי הרוש</b><small data-s="slogan">אוכל טוב באהבה</small></div>
+    </a>
+    <nav class="main" aria-label="ניווט ראשי">
+      <a href="#menu">התפריט</a><a href="#about">עלינו</a><a href="#gallery">גלריה</a><a href="#contact">צור קשר</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="סל הקניות">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="פתיח">
+    <div class="hero-bg" id="heroBg" style="background-image:url(img/photos/hero.webp)"></div>
+    <div class="wrap">
+      <img class="hero-logo" src="img/logo.png" alt="מטעמי הרוש – קייטרינג חלבי עשיר" width="260" height="218">
+      <div class="slogan"><span data-s="slogan">אוכל טוב באהבה</span> ♡</div>
+      <h1 data-s="heroTitle">אוכל ביתי, טרי ועשוי באהבה</h1>
+      <p data-s="heroText"></p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#menu">להזמנה עכשיו</a>
+        <a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener">שאלה בוואטסאפ</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="deco">
+    <div class="wrap">
+      <div class="sec-head"><div class="kicker"><span class="leaf"></span>מה בתפריט<span class="leaf"></span></div><h2>בחרו קטגוריה</h2></div>
+      <div class="cats" id="catTiles"></div>
+    </div>
+  </section>
+
+  <section class="featured" id="featured">
+    <div class="wrap">
+      <div class="sec-head"><div class="kicker"><span class="leaf"></span>הכי אהובים<span class="leaf"></span></div><h2>המומלצים שלנו</h2></div>
+      <div class="hscroll" id="featuredList"></div>
+    </div>
+  </section>
+
+  <section id="menu" class="deco-r" style="padding-top:30px">
+    <div class="wrap">
+      <div class="sec-head"><div class="kicker"><span class="leaf"></span>קייטרינג חלבי עשיר<span class="leaf"></span></div><h2>התפריט המלא</h2></div>
+    </div>
+    <div class="menu-tools">
+      <div class="wrap">
+        <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E5E4E" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span class="sr">חיפוש מנה</span><input id="search" type="search" placeholder="חיפוש מנה או רכיב, למשל: סלמון, בטטה…" autocomplete="off"></label>
+        <div class="chips" id="catChips" role="tablist" aria-label="סינון לפי קטגוריה"></div>
+        <div class="chips" id="dietChips" aria-label="סינון לפי סוג"></div>
+      </div>
+    </div>
+    <div class="wrap" id="menuList"></div>
+  </section>
+
+  <section id="about" class="deco">
+    <div class="wrap about">
+      <div>
+        <div class="sec-head" style="text-align:start"><div class="kicker">נעים להכיר</div><h2>מוריה הרוש והמטבח הביתי</h2></div>
+        <p data-s="about"></p>
+        <div class="cta" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#menu">לתפריט ולהזמנה</a>
+          <a class="btn btn-ghost" id="aboutIg" href="#" target="_blank" rel="noopener">באינסטגרם</a>
+        </div>
+      </div>
+      <div class="pics" id="aboutPics"></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery-sec deco-r">
+    <div class="wrap">
+      <div class="sec-head"><div class="kicker"><span class="leaf"></span>מהאירועים שלנו<span class="leaf"></span></div><h2>גלריה</h2></div>
+      <div class="gallery" id="galleryList"></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head"><div class="kicker"><span class="leaf"></span>נשמח לשמוע<span class="leaf"></span></div><h2>צרו קשר</h2></div>
+      <div class="contact-grid">
+        <div class="c-card"><h3>וואטסאפ וטלפון</h3><p><a id="cPhone" href="#"></a></p><a class="btn btn-wa" id="cWa" href="#" target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a></div>
+        <div class="c-card"><h3>אינסטגרם ואימייל</h3><p><a id="cIg" href="#" target="_blank" rel="noopener"></a></p><p id="cMailP"><a id="cMail" href="#" dir="ltr"></a></p><p>תמונות טריות מהמטבח ומהאירועים.</p></div>
+        <div class="c-card"><h3>שעות פעילות</h3><table class="hours" id="cHours"></table><p id="cPickup" style="margin-top:8px"></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><b data-s="name">מטעמי הרוש</b> · <span data-s="slogan"></span></div>
+  <div>© <span id="year"></span> כל הזכויות שמורות · <a href="admin.html" rel="nofollow">כניסת מנהלת</a></div>
+</footer>
+
+<div class="cart-bar" id="cartBar"><button class="btn btn-primary" id="cartBarBtn"><span>לסל הקניות (<b id="cartBarCount">0</b>)</span><b id="cartBarTotal">₪0</b></button></div>
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="וואטסאפ">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+<div class="overlay" id="ov"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/site-data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
