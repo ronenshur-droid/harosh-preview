@@ -101,9 +101,10 @@ window.SITE_DATA = {
     // ---------- סלטים ----------
     { id: "salad-antipasti", cat: "salads", name: "סלט אנטיפסטי", desc: "חסה, עגבנייה, מלפפון, פלפלים, חצילים ובטטה קלויים בתנור. מעוטר בגבינה בולגרית.", price: 110, unit: "", tags: [], photos: [], options: [], available: true, featured: false },
     { id: "salad-pasta", cat: "salads", name: "סלט פסטה", desc: "חסה, עגבנייה, מלפפון ובצל סגול, מוקפץ עם פטריות, פסטו, פסטה פנה וגבינה בולגרית.", price: 110, unit: "", tags: [], photos: [], options: [], available: true, featured: false },
-    { id: "salad-greek", cat: "salads", name: "סלט יווני", desc: "חסה, עגבנייה, מלפפון, גזר, גבינה בולגרית מעודנת וזיתים שחורים.", price: 110, unit: "", tags: [], photos: [], options: [], available: true, featured: true },
+    { id: "salad-greek", cat: "salads", name: "סלט יווני", desc: "חסה, עגבנייה, מלפפון, גזר, גבינה בולגרית מעודנת וזיתים שחורים.", price: 110, unit: "", tags: [], photos: ["img/photos/greek.webp"], options: [], available: true, featured: true },
     { id: "salad-shuk", cat: "salads", name: "סלט שוק", desc: "חסה, עגבנייה, מלפפון, גזר, בצל סגול וזיתים שחורים.", price: 100, unit: "", tags: [], photos: [], options: [], available: true, featured: false },
     { id: "salad-nicoise", cat: "salads", name: "סלט ניסואז", desc: "חסה, עגבנייה, מלפפון, גזר, טונה, תירס, ביצה קשה וזיתים שחורים.", price: 110, unit: "", tags: ["fish"], photos: [], options: [], available: true, featured: false },
+    { id: "salad-tabbouleh", cat: "salads", name: "סלט טאבולה", desc: "סלט טאבולה טרי.", price: 90, unit: "", tags: [], photos: ["img/photos/tabbouleh.webp"], options: [], available: true, featured: false, badge: "חדש!" },
     { id: "sally-pickles", cat: "salads", name: "החמוצים של סאלי", desc: "חמוצים מרוקאים אותנטיים: שומר, קולורבי, גזר, גמבה, סלרי והמון לימון.", price: 110, unit: "", tags: [], photos: [], options: [], available: true, featured: false },
 
     // ---------- פסטות ----------
@@ -127,6 +128,7 @@ window.SITE_DATA = {
     { id: "dips-jar", cat: "sides", name: "צנצנת מטבלים", desc: "צנצנת מטבלים משתנים, להניח ליד הלחם.", price: 20, unit: "", tags: [], photos: [], options: [], available: true, featured: false },
     { id: "cream-bowl", cat: "sides", name: "קערת שמנת", desc: "קערת שמנת פסטו או שמנת שום שמיר.", price: 50, unit: "", tags: [], photos: [],
       options: [{ name: "סוג", type: "single", required: true, choices: [{ label: "שמנת פסטו", extra: 0 }, { label: "שמנת שום שמיר", extra: 0 }] }], available: true, featured: false },
+    { id: "whole-salmon", cat: "sides", name: "דג סלמון שלם", desc: "דג סלמון שלם אפוי.", price: 250, unit: "", tags: ["fish"], photos: ["img/photos/salmon.webp"], options: [], available: true, featured: true, badge: "חדש!" },
     { id: "fish-platter", cat: "sides", name: "פלטת דגים", desc: "דגים מעושנים, משתנה בהתאם למלאי הקיים: דג מקרל, סלמון, הרינג אדום, הרינג לבן, טונה מטובלת ולימון.", price: 280, unit: "", tags: ["fish"], photos: [], options: [], available: true, featured: false },
     { id: "cheese-platter", cat: "sides", name: "פלטת גבינות עשירה", desc: "גבינת עיזים, גבינה צהובה, מוצרלה, גאודה, צ'דר, עגבניות שרי וזיתים.", price: 220, unit: "", tags: [], photos: ["img/photos/cheese.webp"], options: [], available: true, featured: true },
     { id: "veg-platter", cat: "sides", name: "פלטת ירקות טריים", desc: "מלפפון, גמבה, עגבניות שרי, גזר ותירס גמדי.", price: 50, unit: "", tags: [], photos: ["img/photos/vegplatter.webp", "img/photos/vegplatter2.webp"], options: [], available: true, featured: true },
